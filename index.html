@@ -1,0 +1,39 @@
+<!DOCTYPE html>
+<html lang="en">
+    
+    <head>
+        <title>Simple Chatbot</title>
+        <meta charset="utf-8"/>
+        <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+        <link rel="stylesheet" href="style.css" />
+
+        <link rel="preconnect" href="https://fonts.googleapis.com">
+        <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+        <link href="https://fonts.googleapis.com/css2?family=Inter:ital,opsz,wght@0,14..32,100..900;1,14..32,100..900&family=Yuyu&display=swap" rel="stylesheet">
+    </head>
+    
+    <body>
+
+        <nav>
+            <ul>
+                <a href=""><li>Anastasya</li></a>
+                <a href=""><li>Sandrone</li></a>
+                <a href=""><li>Arlecchino</li></a>
+                <a href=""><li>La Signora</li></a>
+            </ul>
+        </nav>
+
+        <section class="chatbot">
+
+            <form onsubmit="fetchData(); return false;">
+                <label id="label" for="chat">Hello, how have you been?</label>
+                <textarea id="chat" name="chat" rows="10" cols="20">What would you like to discuss?</textarea>
+                <input type="submit" value="submit">
+            </form>
+        </section>
+
+        
+        <script src="script.js"></script>
+    </body>
+
+</html>

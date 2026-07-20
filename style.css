@@ -1,0 +1,95 @@
+* {
+    margin: 0;
+    padding: 0;
+}
+
+body {
+    background-image: linear-gradient( rgba(0, 0, 0, 0.6), rgba(0, 0, 0, 0.6) ),
+    url("images/trail.jpg");
+    background-size: cover;
+    background-repeat: no-repeat;
+    min-height: 100vh;
+}
+
+nav ul {
+    list-style-type: none;
+    color: aliceblue;
+    font-family: 'Yuyu', sans-serif;
+    font-weight: 400;
+    font-size: 30px;
+
+    display: flex;
+    flex-direction: row;
+    gap: 30px;
+    align-items: center;
+    justify-content: space-between;
+    height: 100%;
+    padding: 0 50px;
+}
+
+nav {
+    height: 8vh;
+    margin-top: 10px;
+}
+
+nav li {
+    position: relative;
+    cursor: pointer;
+}
+
+nav li::after {
+    content: "";
+    background-color: aliceblue;
+    position: absolute;
+    width: 0;
+    height: 2px;
+    transition: width 0.7s ease;
+
+    bottom: 0;
+    left: 0;
+}
+
+nav li:hover::after {
+    width: 100%;
+}
+
+nav a {
+    text-decoration: none;
+    color: inherit;
+}
+
+
+.chatbot {
+    display: flex;
+    flex-direction: column;
+    height: 92vh;
+    color: aliceblue;
+    font-family: 'Yuyu', sans-serif;
+    justify-content: center;
+    align-items: center;
+}
+
+.chatbot form {
+    display: flex;
+    flex-direction: column;
+    gap: 40px;
+    width: 40%;
+    font-weight: 400;
+    font-size: 40px;
+}
+
+.chatbot textarea {
+    background: linear-gradient( rgba(0, 0, 0, 0.6), rgba(0, 0, 0, 0.6) );
+    color: aliceblue;
+    font-family: inherit;
+    font-size: 20px;
+}
+
+.chatbot input {
+    width: 20%;
+    padding-bottom: 5px;
+    background: linear-gradient( rgba(0, 0, 0, 0.6), rgba(0, 0, 0, 0.6) );
+    color: aliceblue;
+    font-family: inherit;
+    font-size: 20px;
+}
